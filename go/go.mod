@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	github.com/nats-io/nats.go v1.56.0
-	github.com/onsi/ginkgo/v2 v2.40.3
+	github.com/onsi/ginkgo/v2 v2.40.4
 	github.com/onsi/gomega v1.47.5
 	github.com/redis/go-redis/v9 v9.24.1
 	github.com/vmihailenco/msgpack/v5 v5.4.1
